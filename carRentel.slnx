@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/carRentel.Web/carRentel.Web.csproj" />
+  </Folder>
+  <Project Path="carRentel/carRentel.csproj" />
+</Solution>
